@@ -16,6 +16,8 @@ build it.
   [Cursor](https://zixip.com/cursor/) · [any MCP app](https://zixip.com/mcp/)
 - **The plugin:** [zixip/plugins](https://github.com/zixip/plugins) for Claude Code, Cursor, Grok
   and `npx skills add zixip/plugins`
+- **Open source:** [zixip/qr](https://github.com/zixip/qr), designed QR codes as SVG ·
+  [zixip/site-kit](https://github.com/zixip/site-kit), small-business site templates for AI apps
 - **MCP server:** `https://app.zixip.com/api/mcp`, listed in the
   [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=com.zixip) as
   `com.zixip/workspace`
